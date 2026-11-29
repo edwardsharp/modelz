@@ -22,7 +22,7 @@ closure_gap = 0.25;
 corner_radius = 2; // [0:0.5:6]
 
 /* [living hinges] */
-hinge_thickness = 0.4;
+hinge_thickness = 0.2;
 // flexible distance across each hinge, not its length along the spine.
 hinge_length = 4;
 // keep this at or above `wall` so the web meets the side walls with no dust gap.
