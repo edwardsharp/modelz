@@ -6,8 +6,9 @@ layout = "flat"; // [flat, closed, hinge_test, hinge_test_flat]
 show_cassette = false;
 
 /* [cassette envelope] */
-cassette_length = 101.6;
-cassette_depth = 64;
+// print-fit envelope, not nominal cassette measurements.
+cassette_length = 103.6;
+cassette_depth = 62;
 cassette_thickness = 12.7;
 clearance_xy = 0.6;
 clearance_z = 0.8;
